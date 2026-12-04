@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://x.com/ates_aguloglu"><img src="https://img.shields.io/badge/X-2a0a0e?style=for-the-badge&logo=x&logoColor=ff3b3f" alt="X"></a>
+  <a href="https://www.instagram.com/ates_aguloglu/"><img src="https://img.shields.io/badge/Instagram-2a0a0e?style=for-the-badge&logo=instagram&logoColor=ff3b3f" alt="Instagram"></a>
+  <a href="https://discord.com/users/422490536155545610"><img src="https://img.shields.io/badge/Discord-2a0a0e?style=for-the-badge&logo=discord&logoColor=ff3b3f" alt="Discord"></a>
+</p>
+
+<p align="center">
   <b><a href="https://ates242.github.io/pixel-vibe-radio/">Pixel Vibe Radio</a></b> / <b><a href="https://www.youtube.com/channel/UCJC9Me606_HtJc0zPGTdQ3Q">Café stream</a></b> / <b><a href="https://github.com/Ates242/Yamato">Yamato</a></b>
 </p>
 
