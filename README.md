@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://atesaguloglu07-star.github.io/pixel-vibe-radio/">Pixel Vibe Radio</a></b> / <b><a href="https://www.youtube.com/channel/UCJC9Me606_HtJc0zPGTdQ3Q">Café stream</a></b> / <b><a href="https://github.com/atesaguloglu07-star/Yamato">Yamato</a></b>
+  <b><a href="https://ates242.github.io/pixel-vibe-radio/">Pixel Vibe Radio</a></b> / <b><a href="https://www.youtube.com/channel/UCJC9Me606_HtJc0zPGTdQ3Q">Café stream</a></b> / <b><a href="https://github.com/Ates242/Yamato">Yamato</a></b>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
   <tr>
     <td width="50%" valign="top">
       <sub>01 / MONEY</sub>
-      <h3><a href="https://github.com/atesaguloglu07-star/Yamato">Yamato</a></h3>
+      <h3><a href="https://github.com/Ates242/Yamato">Yamato</a></h3>
       <p>A desktop app to track my stocks and portfolio, with live prices. C#, WPF, .NET 9 and SQLite.</p>
-      <b><a href="https://github.com/atesaguloglu07-star/Yamato">Open Yamato →</a></b>
+      <b><a href="https://github.com/Ates242/Yamato">Open Yamato →</a></b>
     </td>
     <td width="50%" valign="top">
       <sub>02 / MUSIC</sub>
@@ -32,9 +32,9 @@
   <tr>
     <td width="50%" valign="top">
       <sub>03 / SITE</sub>
-      <h3><a href="https://github.com/atesaguloglu07-star/pixel-vibe-radio">Pixel Vibe Radio website</a></h3>
+      <h3><a href="https://github.com/Ates242/pixel-vibe-radio">Pixel Vibe Radio website</a></h3>
       <p>The little pixel café page for the stream. Open source, so you can peek inside.</p>
-      <b><a href="https://github.com/atesaguloglu07-star/pixel-vibe-radio">See the code →</a></b>
+      <b><a href="https://github.com/Ates242/pixel-vibe-radio">See the code →</a></b>
     </td>
     <td width="50%" valign="top">
       <sub>04 / HOME LAB</sub>
