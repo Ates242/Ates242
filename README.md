@@ -1,4 +1,9 @@
 <p align="center">
+  <b>1&gt;0</b><br>
+  <b>So Did Jesus</b>
+</p>
+
+<p align="center">
   <img src="assets/header.svg" alt="Ateş - games, home servers, tools I build for myself" width="100%">
 </p>
 
