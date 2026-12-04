@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/header-laser.svg" alt="Ateş - games, home servers, tools I build for myself" width="100%">
+  <img src="assets/header-forest.svg" alt="Ateş - home server, local AI, tools I build for myself" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://x.com/ates_aguloglu"><img src="https://img.shields.io/badge/X-2a0a0e?style=for-the-badge&logo=x&logoColor=ff3b3f" alt="X"></a>
-  <a href="https://www.instagram.com/ates_aguloglu/"><img src="https://img.shields.io/badge/Instagram-2a0a0e?style=for-the-badge&logo=instagram&logoColor=ff3b3f" alt="Instagram"></a>
-  <a href="https://discord.com/users/422490536155545610"><img src="https://img.shields.io/badge/Discord-2a0a0e?style=for-the-badge&logo=discord&logoColor=ff3b3f" alt="Discord"></a>
+  <a href="https://x.com/ates_aguloglu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/ates_aguloglu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://discord.com/users/422490536155545610"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
@@ -13,9 +13,11 @@
 </p>
 
 <p align="center">
-  Hey, I'm Ateş. I'm a university student.<br>
-  I make games, run a server at home, and build small tools for myself.<br>
-  If I need something and it doesn't exist, I try to build it. Sometimes it even works. 😄
+  I'm Ateş. University student by day, builder by night.<br>
+  I run my own server at home, with my own local AI living on it.<br>
+  I'm deep into AI: models, agents, and the tools I build around them.<br>
+  Off the screen, I love LARPing.<br>
+  If something I need doesn't exist, I build it. Sometimes it works. Sometimes it burns.
 </p>
 
 ## Start here
@@ -51,10 +53,6 @@
   </tr>
 </table>
 
-## On the workbench
-
-A 2D top-down hotel game in Unity. Work in progress, private for now. Maybe soon! 🏨
-
 ## Tools
 
 <p align="center">
@@ -71,3 +69,5 @@ A 2D top-down hotel game in Unity. Work in progress, private for now. Maybe soon
   <b>Build it. Break it. Fix it. Ship it.</b><br>
   <sub>Made at night, with coffee and a very busy home server.</sub>
 </p>
+
+<p align="center"><sub>by Claude</sub></p>
