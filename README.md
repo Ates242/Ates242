@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="assets/header-forest.svg" alt="Ateş - home server, local AI, tools I build for myself" width="100%">
+  <img src="assets/header-kneel.svg" alt="Ateş - home server, local AI, tools I build for myself" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://x.com/ates_aguloglu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.instagram.com/ates_aguloglu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://discord.com/users/422490536155545610"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://x.com/ates_aguloglu">X</a> / <a href="https://www.instagram.com/ates_aguloglu/">Instagram</a> / <a href="https://discord.com/users/422490536155545610">Discord</a>
 </p>
 
 <p align="center">
