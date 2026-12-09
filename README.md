@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="assets/header-final.svg" alt="Ateş - home server, local AI, tools I build for myself" width="100%">
-</p>
-
-<p align="center">
   <a href="https://x.com/ates_aguloglu">X</a> / <a href="https://www.instagram.com/ates_aguloglu/">Instagram</a> / <a href="https://discord.com/users/422490536155545610">Discord</a>
 </p>
 
