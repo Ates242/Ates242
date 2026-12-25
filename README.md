@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://ates242.github.io/pixel-vibe-radio/">Pixel Vibe Radio</a></b> / <b><a href="https://www.youtube.com/channel/UCJC9Me606_HtJc0zPGTdQ3Q">Café stream</a></b> / <b><a href="https://github.com/Ates242/Yamato">Yamato</a></b>
+  <b><a href="https://github.com/Ates242/Yamato">Yamato</a></b>
 </p>
 
 <p align="center">
@@ -25,21 +25,7 @@
       <b><a href="https://github.com/Ates242/Yamato">Open Yamato →</a></b>
     </td>
     <td width="50%" valign="top">
-      <sub>02 / MUSIC</sub>
-      <h3><a href="https://www.youtube.com/channel/UCJC9Me606_HtJc0zPGTdQ3Q">Pixel Vibe Radio</a></h3>
-      <p>A 24/7 café and study music live stream from my small home server. A new city café every ~11 hours. ffmpeg, bash, YouTube API.</p>
-      <b><a href="https://www.youtube.com/channel/UCJC9Me606_HtJc0zPGTdQ3Q">Listen now →</a></b>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>03 / SITE</sub>
-      <h3><a href="https://github.com/Ates242/pixel-vibe-radio">Pixel Vibe Radio website</a></h3>
-      <p>The little pixel café page for the stream. Open source, so you can peek inside.</p>
-      <b><a href="https://github.com/Ates242/pixel-vibe-radio">See the code →</a></b>
-    </td>
-    <td width="50%" valign="top">
-      <sub>04 / HOME LAB</sub>
+      <sub>02 / HOME LAB</sub>
       <h3>My home server</h3>
       <p>A small Linux box that runs the stream, the music generation and my little bots. It works harder than I do.</p>
       <b>Always on ⚡</b>
